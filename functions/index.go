@@ -14,7 +14,14 @@ func namesList(){
 	}
 }
 
+// parameters and arguments
+
+func describeMe(name string, age int){
+	fmt.Println("I am ", name,  age, "years of age ")
+}
+
 
 func main(){
 	namesList()
+	describeMe("shadrack", 45)
 }
